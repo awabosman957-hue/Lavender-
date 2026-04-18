@@ -1,0 +1,236 @@
+# Lavender-<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البنفسج بيوتي سنتر | عالم الجمال</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital@1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-purple: #7b2cbf;
+            --soft-purple: #f3e8ff;
+            --gold: #d4af37;
+            --text-color: #4a4a4a;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #fff;
+            margin: 0;
+            color: var(--text-color);
+        }
+
+        /* الهيدر */
+        header {
+            background: #fff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Amiri', serif;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--main-purple);
+        }
+
+        /* واجهة العرض الرئيسية */
+        .hero {
+            background: linear-gradient(rgba(123, 44, 191, 0.1), rgba(0,0,0,0.05)), 
+                        url('https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            background: rgba(123, 44, 191, 0.7);
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 2.5rem;
+        }
+
+        /* القائمة التصنيفية */
+        .categories-nav {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px 5%;
+            gap: 10px;
+            background: var(--soft-purple);
+        }
+
+        .cat-btn {
+            background: white;
+            border: 1px solid var(--main-purple);
+            padding: 8px 20px;
+            border-radius: 20px;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cat-btn:hover {
+            background: var(--main-purple);
+            color: white;
+        }
+
+        /* شبكة المنتجات */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 40px 5%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .category-name {
+            font-size: 12px;
+            color: var(--main-purple);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .product-title {
+            font-size: 18px;
+            margin: 10px 0;
+            font-weight: 700;
+        }
+
+        .price {
+            color: var(--gold);
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .order-btn {
+            background: var(--main-purple);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            margin-top: 15px;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* فوتر */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        /* تصميم الموبايل */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.5rem; }
+            .products-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">البنفسج بيوتي سنتر</div>
+        <div>🛍️ سلة المشتريات</div>
+    </header>
+
+    <section class="hero">
+        <h1>متعة التسوق في عالم الجمال</h1>
+    </section>
+
+    <div class="categories-nav">
+        <button class="cat-btn">الكل</button>
+        <button class="cat-btn">سكين كير (Skin Care)</button>
+        <button class="cat-btn">هير كير (Hair Care)</button>
+        <button class="cat-btn">عطور</button>
+        <button class="cat-btn">أطفال</button>
+        <button class="cat-btn">إكسسوارات</button>
+    </div>
+
+    <main class="products-grid">
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=500&q=80" alt="Skin Care">
+            <div class="card-content">
+                <span class="category-name">سكين كير</span>
+                <div class="product-title">مرطب الوجه الليلي بالفيتامينات</div>
+                <div class="price">120 ر.س</div>
+                <button class="order-btn">اطلبي الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=500&q=80" alt="Perfume">
+            <div class="card-content">
+                <span class="category-name">عطور</span>
+                <div class="product-title">عطر زهور البنفسج الفاخر</div>
+                <div class="price">350 ر.س</div>
+                <button class="order-btn">اطلبي الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515488764276-beab7607c1e6?auto=format&fit=crop&w=500&q=80" alt="Kids">
+            <div class="card-content">
+                <span class="category-name">أطفال</span>
+                <div class="product-title">بودرة الأطفال الناعمة</div>
+                <div class="price">45 ر.س</div>
+                <button class="order-btn">اطلبي الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1535633302703-04239b6cf20b?auto=format&fit=crop&w=500&q=80" alt="Accessories">
+            <div class="card-content">
+                <span class="category-name">إكسسوارات</span>
+                <div class="product-title">طقم أقراط ذهبية ناعمة</div>
+                <div class="price">85 ر.س</div>
+                <button class="order-btn">اطلبي الآن</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>البنفسج بيوتي سنتر - جمالك هو شغفنا</p>
+        <p>تواصلوا معنا عبر الواتساب: 05xxxxxxx</p>
+    </footer>
+
+</body>
+</html>
